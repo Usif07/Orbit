@@ -6,6 +6,11 @@ Thumbs.db
 .env.*
 !.env.example
 
+bin/
+obj/
+.vs/
+*.user
+
 # .NET
 **/bin/
 **/obj/

@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Orbit.Api/Orbit.Api.csproj" />
+    <Project Path="src/Orbit.SharedKernel/Orbit.SharedKernel.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/">
+    <Project Path="src/Modules/Orbit.Finance/Orbit.Finance.csproj" />
+    <Project Path="src/Modules/Orbit.Identity/Orbit.Identity.csproj" />
+    <Project Path="src/Modules/Orbit.Notifications/Orbit.Notifications.csproj" />
+    <Project Path="src/Modules/Orbit.Operations/Orbit.Operations.csproj" />
+    <Project Path="src/Modules/Orbit.Shipments/Orbit.Shipments.csproj" />
+  </Folder>
+</Solution>
